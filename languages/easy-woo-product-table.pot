@@ -1,0 +1,380 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: EasyWooProductTable 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-12-28 12:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco Translate 2.6.6\n"
+"X-Domain: easy-woo-product-table\n"
+
+#. Description of the plugin
+msgid "A lightweight, AJAX-powered WooCommerce product table plugin."
+msgstr ""
+
+#. Name of the plugin
+msgid "EasyWoo Product Table"
+msgstr ""
+
+#: app/Admin/AdminMenu.php:24 templates/admin/list-tables.php:40
+msgid "Product Tables"
+msgstr ""
+
+#: templates/admin/list-tables.php:42 templates/admin/edit-table.php:67
+msgid "Add New"
+msgstr ""
+
+#: templates/admin/list-tables.php:57
+msgid "Items per page:"
+msgstr ""
+
+#: templates/admin/list-tables.php:66
+msgid "Apply"
+msgstr ""
+
+#: templates/admin/list-tables.php:73
+#, php-format
+msgid "%s item"
+msgid_plural "%s items"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/admin/list-tables.php:80
+msgid "No product tables found."
+msgstr ""
+
+#: templates/admin/list-tables.php:82
+msgid "Create your first table"
+msgstr ""
+
+#: templates/admin/list-tables.php:89
+msgid "Table deleted."
+msgstr ""
+
+#: templates/admin/list-tables.php:93
+msgid "Table duplicated successfully."
+msgstr ""
+
+#: templates/admin/list-tables.php:100 templates/admin/edit-table.php:121
+msgid "Table Name"
+msgstr ""
+
+#: templates/admin/list-tables.php:104 templates/admin/edit-table.php:101
+msgid "Shortcode"
+msgstr ""
+
+#: templates/admin/list-tables.php:108
+msgid "Date"
+msgstr ""
+
+#: templates/admin/list-tables.php:123
+msgid "Edit"
+msgstr ""
+
+#: templates/admin/list-tables.php:131
+msgid "Clone this table"
+msgstr ""
+
+#: templates/admin/list-tables.php:132
+msgid "Duplicate"
+msgstr ""
+
+#: templates/admin/list-tables.php:143 templates/admin/edit-table.php:77
+msgid "Are you sure?"
+msgstr ""
+
+#: templates/admin/list-tables.php:144
+msgid "Delete"
+msgstr ""
+
+#: templates/admin/edit-table.php:59
+msgid "Edit Product Table"
+msgstr ""
+
+#: templates/admin/edit-table.php:59
+msgid "Create New Table"
+msgstr ""
+
+#: templates/admin/edit-table.php:63
+msgid "All Tables"
+msgstr ""
+
+#: templates/admin/edit-table.php:78
+msgid "Move to Trash"
+msgstr ""
+
+#: templates/admin/edit-table.php:87
+msgid "Table saved successfully."
+msgstr ""
+
+#: templates/admin/edit-table.php:89
+msgid "Previous table saved. Ready to create a new one."
+msgstr ""
+
+#: templates/admin/edit-table.php:111
+msgid "Copy this shortcode and paste it into any Page or Post to display this table."
+msgstr ""
+
+#: templates/admin/edit-table.php:118
+msgid "General Settings"
+msgstr ""
+
+#: templates/admin/edit-table.php:123
+msgid "e.g., Summer Sale List"
+msgstr ""
+
+#: templates/admin/edit-table.php:128
+msgid "Product Source"
+msgstr ""
+
+#: templates/admin/edit-table.php:129
+msgid "Select which products to display."
+msgstr ""
+
+#: templates/admin/edit-table.php:134
+msgid "Products to Show"
+msgstr ""
+
+#: templates/admin/edit-table.php:137
+msgid "All Products"
+msgstr ""
+
+#: templates/admin/edit-table.php:138
+msgid "On Sale Products"
+msgstr ""
+
+#: templates/admin/edit-table.php:139
+msgid "Specific Categories"
+msgstr ""
+
+#: templates/admin/edit-table.php:140
+msgid "Specific Products"
+msgstr ""
+
+#: templates/admin/edit-table.php:145
+msgid "Select Categories"
+msgstr ""
+
+#: templates/admin/edit-table.php:147
+msgid "Select categories..."
+msgstr ""
+
+#: templates/admin/edit-table.php:156
+msgid "Select one or more categories to filter products."
+msgstr ""
+
+#: templates/admin/edit-table.php:160
+msgid "Select Products"
+msgstr ""
+
+#: templates/admin/edit-table.php:165 templates/admin/edit-table.php:261 app/Frontend/TableRenderer.php:84
+msgid "Search by product name or SKU."
+msgstr ""
+
+#: templates/admin/edit-table.php:171 templates/admin/edit-table.php:38
+msgid "Columns"
+msgstr ""
+
+#: templates/admin/edit-table.php:172
+msgid "Drag to reorder. Uncheck to hide."
+msgstr ""
+
+#: templates/admin/edit-table.php:201
+msgid "Display Settings"
+msgstr ""
+
+#: templates/admin/edit-table.php:205
+msgid "Items Per Page"
+msgstr ""
+
+#: templates/admin/edit-table.php:211 app/Frontend/TableRenderer.php:91
+msgid "All"
+msgstr ""
+
+#: templates/admin/edit-table.php:217
+msgid "Number of products to show per page."
+msgstr ""
+
+#: templates/admin/edit-table.php:221
+msgid "Show Search Box"
+msgstr ""
+
+#: templates/admin/edit-table.php:226
+msgid "Enable search input above the table"
+msgstr ""
+
+#: templates/admin/edit-table.php:231
+msgid "Show Category Filter"
+msgstr ""
+
+#: templates/admin/edit-table.php:236
+msgid "Enable category dropdown filter above the table"
+msgstr ""
+
+#: templates/admin/edit-table.php:241
+msgid "Hide on Mobile"
+msgstr ""
+
+#: templates/admin/edit-table.php:243
+msgid "Select columns to hide on mobile..."
+msgstr ""
+
+#: templates/admin/edit-table.php:255
+msgid "Select columns to hide on small screens. Only active columns are shown."
+msgstr ""
+
+#: templates/admin/edit-table.php:260
+msgid "Add to Cart Style"
+msgstr ""
+
+#: templates/admin/edit-table.php:264
+msgid "Text Button (\"Add to Cart\")"
+msgstr ""
+
+#: templates/admin/edit-table.php:265
+msgid "Icon Only (Cart Icon)"
+msgstr ""
+
+#: templates/admin/edit-table.php:266
+msgid "Quantity Input + Button"
+msgstr ""
+
+#: templates/admin/edit-table.php:271
+msgid "Table Styling"
+msgstr ""
+
+#: templates/admin/edit-table.php:275
+msgid "Default"
+msgstr ""
+
+#: templates/admin/edit-table.php:276
+msgid "Minimal (No Borders)"
+msgstr ""
+
+#: templates/admin/edit-table.php:277
+msgid "Striped Rows"
+msgstr ""
+
+#: templates/admin/edit-table.php:283
+msgid "Save Table"
+msgstr ""
+
+#: templates/admin/edit-table.php:284
+msgid "Save & Add New"
+msgstr ""
+
+#: app/Admin/DuplicateHandler.php:19
+msgid "You do not have permission to perform this action."
+msgstr ""
+
+#: app/Admin/DuplicateHandler.php:27
+msgid "Invalid table ID."
+msgstr ""
+
+#: app/Admin/DuplicateHandler.php:35 app/Frontend/Shortcode.php:33
+msgid "Table not found."
+msgstr ""
+
+#: app/Admin/DuplicateHandler.php:45
+msgid "(Copy)"
+msgstr ""
+
+#: app/Frontend/Shortcode.php:33 app/Frontend/TableRenderer.php:49
+msgid "Product table not found."
+msgstr ""
+
+#: app/Frontend/Shortcode.php:63
+msgid "Add Selected to Cart"
+msgstr ""
+
+#: app/Frontend/TableRenderer.php:34
+msgid "No products found."
+msgstr ""
+
+#: app/Frontend/TableRenderer.php:84
+msgid "Search products..."
+msgstr ""
+
+#: app/Frontend/TableRenderer.php:91
+msgid "All Categories"
+msgstr ""
+
+#: app/Frontend/TableRenderer.php:106
+msgid "Filter"
+msgstr ""
+
+#: app/Frontend/TableRenderer.php:198
+msgid "In Stock"
+msgstr ""
+
+#: app/Frontend/TableRenderer.php:198
+msgid "Out of Stock"
+msgstr ""
+
+#: app/Frontend/TableRenderer.php:273
+msgid "Thumbnail"
+msgstr ""
+
+#: app/Frontend/TableRenderer.php:274
+msgid "Name"
+msgstr ""
+
+#: app/Frontend/TableRenderer.php:275
+msgid "Description"
+msgstr ""
+
+#: app/Frontend/TableRenderer.php:276
+msgid "SKU"
+msgstr ""
+
+#: app/Frontend/TableRenderer.php:277
+msgid "Price"
+msgstr ""
+
+#: app/Frontend/TableRenderer.php:278
+msgid "Stock Status"
+msgstr ""
+
+#: app/Frontend/TableRenderer.php:279
+msgid "Categories"
+msgstr ""
+
+#: app/Frontend/TableRenderer.php:280
+msgid "Add to Cart"
+msgstr ""
+
+#: app/Frontend/TableRenderer.php:272
+msgid "Checkbox (Bulk)"
+msgstr ""
+
+#: app/Frontend/TableRenderer.php:272
+msgid "Select All"
+msgstr ""
+
+#: app/Frontend/TableRenderer.php:305
+msgid "Product unavailable"
+msgstr ""
+
+#: app/API/AjaxHandler.php:31
+msgid "No items selected."
+msgstr ""
+
+#: app/API/AjaxHandler.php:57
+#, php-format
+msgid "%d items added to cart. %d item(s) failed (check stock/requirements)."
+msgstr ""
+
+#: app/API/AjaxHandler.php:61
+#, php-format
+msgid "%d items added to cart."
+msgstr ""
+
+#: app/API/AjaxHandler.php:69
+msgid "Could not add items to cart. They may be out of stock."
+msgstr ""

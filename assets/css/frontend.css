@@ -1,0 +1,373 @@
+/**
+ * Frontend Stylesheet.
+ *
+ * Styles for the public-facing product table.
+ * 1. Container & Table Layout
+ * 2. Controls (Search, Filter, Bulk)
+ * 3. Pagination
+ * 4. Add to Cart & Stock Status
+ * 5. Responsive Utilities
+ */
+
+/* =========================================
+   1. Container & Table Layout
+   ========================================= */
+
+.ewpt-container {
+	margin-bottom: 20px;
+	font-size: 15px;
+	width: 100%;
+	max-width: 100%;
+	position: relative; /* Context for loading overlay */
+}
+
+/* Loading State */
+.ewpt-container.ewpt-loading {
+	opacity: 0.6;
+	pointer-events: none;
+	transition: opacity 0.2s;
+}
+
+/* Scroll Wrapper for Responsive Tables */
+.ewpt-scroll-wrapper {
+	width: 100%;
+	overflow-x: auto;
+	-webkit-overflow-scrolling: touch;
+	border: 1px solid #eee;
+	border-radius: 4px;
+}
+
+.ewpt-table {
+	width: 100%;
+	border-collapse: collapse;
+	table-layout: auto;
+	/* Force min-width so scrolling triggers on small screens instead of squishing */
+	min-width: 600px;
+}
+
+.ewpt-table th,
+.ewpt-table td {
+	padding: 12px;
+	text-align: left;
+	border-bottom: 1px solid #eee;
+	vertical-align: middle;
+}
+
+.ewpt-table thead th {
+	background-color: #f9f9f9;
+	font-weight: 600;
+	color: #333;
+	border-bottom: 2px solid #eee;
+}
+
+.ewpt-table img {
+	max-width: 60px;
+	height: auto;
+	border-radius: 4px;
+	display: block; /* Removes bottom spacing */
+}
+
+/* Column Width Stability */
+.ewpt-col-checkbox {
+	width: 40px;
+	text-align: center;
+}
+.ewpt-col-image {
+	width: 80px;
+	text-align: center;
+}
+.ewpt-col-sku {
+	width: 100px;
+	white-space: nowrap;
+}
+.ewpt-col-price {
+	width: 110px;
+	white-space: nowrap;
+	font-weight: 600;
+}
+.ewpt-col-stock {
+	width: 120px;
+}
+.ewpt-col-add-to-cart {
+	width: 180px;
+	white-space: nowrap;
+}
+/* Name and Description take remaining space */
+.ewpt-col-name,
+.ewpt-col-description {
+	min-width: 150px;
+}
+
+/* =========================================
+   2. Controls (Search, Filter, Bulk)
+   ========================================= */
+
+.ewpt-controls-wrapper {
+	margin-bottom: 20px;
+	background: #f9f9f9;
+	padding: 15px;
+	border: 1px solid #eee;
+	border-radius: 6px;
+}
+
+.ewpt-control-form {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	align-items: center;
+}
+
+.ewpt-control-item {
+	position: relative;
+	display: flex;
+	align-items: center;
+}
+
+/* Search Box */
+.ewpt-search-wrap {
+	flex-grow: 1;
+	min-width: 200px;
+}
+
+.ewpt-search-input {
+	width: 100%;
+	padding: 8px 30px 8px 12px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	font-size: 14px;
+	height: 36px;
+	box-sizing: border-box;
+}
+
+.ewpt-search-reset {
+	position: absolute;
+	right: 8px;
+	top: 50%;
+	transform: translateY(-50%);
+	color: #999;
+	cursor: pointer;
+	font-size: 16px;
+	display: none; /* JS toggles this */
+	line-height: 1;
+}
+
+.ewpt-search-reset:hover {
+	color: #d63638;
+}
+
+/* Category Dropdown */
+.ewpt-cat-wrap {
+	min-width: 150px;
+}
+
+.ewpt-cat-filter {
+	width: 100%;
+	padding: 0 24px 0 12px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	height: 36px;
+	background-color: #fff;
+	cursor: pointer;
+	box-sizing: border-box;
+}
+
+/* Action Buttons */
+.ewpt-filter-btn,
+.ewpt-bulk-add-btn {
+	border: none;
+	border-radius: 4px;
+	padding: 0 20px;
+	height: 36px;
+	cursor: pointer;
+	font-weight: 500;
+	transition: background 0.2s;
+}
+
+/* Filter Button (Blue) */
+.ewpt-filter-btn {
+	background-color: #2271b1;
+	color: #fff;
+}
+.ewpt-filter-btn:hover {
+	background-color: #135e96;
+}
+
+/* Bulk Add Button (Green) */
+.ewpt-bulk-add-btn {
+	background-color: #46b450;
+	color: #fff;
+}
+.ewpt-bulk-add-btn:hover {
+	background-color: #3a9c42;
+}
+.ewpt-bulk-add-btn:disabled {
+	background-color: #a5d6a7;
+	cursor: not-allowed;
+	opacity: 0.7;
+}
+
+/* =========================================
+   3. Pagination
+   ========================================= */
+
+.ewpt-pagination {
+	margin-top: 20px;
+	text-align: center;
+}
+
+.ewpt-pagination ul {
+	display: inline-flex;
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	gap: 5px;
+	align-items: center;
+	justify-content: center;
+	border: none !important;
+}
+
+/* Base style for both links and current span */
+.ewpt-pagination .page-numbers {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-width: 32px;
+	height: 32px;
+	padding: 0 8px;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	font-size: 14px;
+	font-weight: 500;
+	line-height: 1;
+	text-decoration: none;
+	background-color: #fff;
+	color: #2c3338;
+	transition: all 0.2s ease;
+	box-sizing: border-box;
+}
+
+.ewpt-pagination ul.page-numbers {
+	border: none !important;
+}
+
+/* Hover State */
+.ewpt-pagination a.page-numbers:hover {
+	background-color: #f0f0f1;
+	border-color: #8c8f94;
+	color: #1d2327;
+}
+
+/* Active State */
+.ewpt-pagination .page-numbers.current {
+	background-color: #2271b1;
+	border-color: #2271b1;
+	color: #ffffff;
+	cursor: default;
+}
+
+/* Dots State */
+.ewpt-pagination .page-numbers.dots {
+	border: none;
+	background: transparent;
+	cursor: default;
+}
+
+/* =========================================
+   4. Add to Cart & Stock Status
+   ========================================= */
+
+/* Stock Status Colors */
+.ewpt-stock-status.in-stock {
+	color: #0a9900;
+	font-weight: 500;
+}
+.ewpt-stock-status.out-of-stock {
+	color: #d63638;
+	font-weight: 500;
+}
+.ewpt-stock-status.on-backorder {
+	color: #d88e00;
+}
+
+/* Add to Cart Wrapper */
+.ewpt-add-to-cart-wrap {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+/* Quantity Input */
+.ewpt-add-to-cart-wrap .ewpt-qty-input {
+	width: 60px !important;
+	min-width: 60px;
+	height: 36px;
+	padding: 0 5px;
+	text-align: center;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+}
+
+/* "Icon Only" Button Style (Plus Icon) */
+.ewpt-icon-btn.dashicons {
+	font-family: "dashicons";
+	display: inline-flex;
+	justify-content: center;
+	align-items: center;
+	width: 36px;
+	height: 36px;
+	background: #2271b1;
+	color: #fff;
+	border-radius: 4px;
+	font-size: 20px;
+	cursor: pointer;
+	border: none;
+	text-decoration: none;
+	padding: 0;
+}
+.ewpt-icon-btn.dashicons:hover {
+	background: #135e96;
+}
+
+/* "View Cart" Link (Appears after AJAX add) */
+.ewpt-add-to-cart-wrap .added_to_cart {
+	display: inline-flex;
+	justify-content: center;
+	align-items: center;
+	width: 36px;
+	height: 36px;
+	background: #46b450;
+	border-radius: 4px;
+	text-decoration: none;
+	margin-left: 5px;
+	font-size: 0; /* Hide text, show icon */
+}
+.ewpt-add-to-cart-wrap .added_to_cart:before {
+	content: "\f174"; /* Dashicons Cart ID */
+	font-family: "dashicons";
+	font-size: 20px;
+	color: #fff;
+}
+.ewpt-add-to-cart-wrap .added_to_cart:hover {
+	background: #3a9c42;
+}
+
+/* =========================================
+   5. Responsive Utilities
+   ========================================= */
+
+@media screen and (max-width: 768px) {
+	.ewpt-hide-mobile {
+		display: none !important;
+	}
+}
+
+@media screen and (max-width: 600px) {
+	.ewpt-control-form {
+		flex-direction: column;
+		align-items: stretch;
+	}
+	.ewpt-search-wrap,
+	.ewpt-cat-wrap {
+		width: 100%;
+	}
+}

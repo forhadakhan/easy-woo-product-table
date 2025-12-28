@@ -1,0 +1,23 @@
+{
+	"name": "forhad/easy-woo-product-table",
+	"description": "Create and manage responsive WooCommerce product tables.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"authors": [
+		{
+			"name": "Forhad Khan",
+			"email": "forhadkhan.pm@gmail.com"
+		}
+	],
+	"autoload": {
+		"psr-4": {
+			"EasyWooProductTable\\": "app/"
+		}
+	},
+	"require": {
+		"php": ">=7.4"
+	},
+	"config": {
+		"optimize-autoloader": true
+	}
+}

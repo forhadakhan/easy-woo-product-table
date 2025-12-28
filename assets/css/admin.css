@@ -1,0 +1,237 @@
+/**
+ * Admin Stylesheet.
+ *
+ * Styles for the EasyWooProductTable settings and list pages.
+ *
+ * 1. Layout & Containers
+ * 2. Card Components
+ * 3. Sortable Column List
+ * 4. List Table (Thead & Grid)
+ * 5. Pagination
+ * 6. Buttons & Utilities
+ */
+
+/* =========================================
+   1. Layout & Containers
+   ========================================= */
+
+/* Wrap the main list view */
+.ewpt-wrapper .wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.admin-heading {
+    margin: 20px 0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Edit Form Container - Centered and constrained */
+.ewpt-form-container {
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+/* =========================================
+   2. Card Components
+   ========================================= */
+
+.ewpt-wrapper .card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    padding: 20px 30px;
+    margin: 20px 0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    border-radius: 4px;
+    max-width: 100%; /* Ensure it fills container */
+    box-sizing: border-box;
+}
+
+.ewpt-wrapper .card h2 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+    font-size: 1.2em;
+}
+
+/* Description text inside cards */
+.ewpt-wrapper .card .description {
+    color: #646970;
+    font-style: italic;
+    margin-top: 5px;
+}
+
+/* Form Table overrides within cards */
+.ewpt-wrapper .card .form-table th {
+    padding: 15px 10px 15px 0;
+    width: 200px;
+}
+
+.ewpt-wrapper .card .form-table td {
+    padding: 15px 0;
+}
+
+/* =========================================
+   3. Sortable Column List
+   ========================================= */
+
+#ewpt-sortable-columns {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+    width: 100%;
+}
+
+#ewpt-sortable-columns li {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-left: 4px solid #2271b1; /* WP Blue accent */
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    cursor: move;
+    display: flex;
+    align-items: center;
+    border-radius: 3px;
+    transition: box-shadow 0.2s ease;
+}
+
+#ewpt-sortable-columns li:hover {
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#ewpt-sortable-columns li .dashicons-sort {
+    margin-right: 15px;
+    color: #a7aaad;
+    cursor: grab;
+}
+
+#ewpt-sortable-columns li label {
+    cursor: pointer;
+    flex-grow: 1; /* Make label clickable area larger */
+}
+
+/* =========================================
+   4. List Table (Thead & Grid)
+   ========================================= */
+
+/* Blue Header for List Table */
+.ewpt-table-list thead th {
+    background-color: #2271b1;
+    color: #ffffff !important;
+    border-bottom: none;
+    vertical-align: middle;
+    font-weight: 600;
+}
+
+.ewpt-table-list thead th a {
+    color: #ffffff !important;
+    text-decoration: none;
+}
+
+.ewpt-table-list thead th a:hover {
+    text-decoration: underline;
+    color: #f0f0f1 !important;
+}
+
+/* Column Widths (Adjusted for better visual balance) */
+.ewpt-col-id { width: 10%; }
+.ewpt-col-name { width: 40%; }
+.ewpt-col-shortcode { width: 30%; }
+.ewpt-col-date { width: 20%; }
+
+/* Shortcode Input Styling */
+.ewpt-table-list .shortcode-input {
+    background: transparent;
+    border: 1px dashed #ccc;
+    box-shadow: none;
+    width: 100%;
+    color: #50575e;
+    font-family: monospace;
+    font-size: 13px;
+    padding: 4px 8px;
+    border-radius: 3px;
+}
+
+.ewpt-table-list .shortcode-input:focus {
+    background: #fff;
+    border-color: #2271b1;
+    color: #000;
+}
+
+/* =========================================
+   5. Pagination
+   ========================================= */
+
+.tablenav-pages .page-numbers {
+    display: inline-block;
+    padding: 5px 10px;
+    margin: 0 2px;
+    border: 1px solid #c3c4c7;
+    background: #f6f7f7;
+    color: #2c3338;
+    text-decoration: none;
+    border-radius: 3px;
+    font-size: 13px;
+    line-height: 1.5;
+    transition: all 0.1s ease;
+}
+
+.tablenav-pages .page-numbers:hover:not(.current):not(.dots) {
+    background: #f0f0f1;
+    border-color: #8c8f94;
+    color: #1d2327;
+}
+
+.tablenav-pages .page-numbers.current {
+    background: #2271b1;
+    border-color: #2271b1;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: default;
+}
+
+.tablenav-pages .page-numbers.dots {
+    background: transparent;
+    border: none;
+    cursor: default;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+/* =========================================
+   6. Buttons & Utilities
+   ========================================= */
+
+/* Save Button Alignment in Edit Form */
+.ewpt-form-container .submit {
+    text-align: right; /* Standard WP alignment is usually left, but right feels more modern for actions */
+    margin-top: 20px;
+    padding: 0;
+}
+
+.ewpt-form-container .submit .button {
+    margin-left: 10px;
+}
+
+/* Delete Button specific style */
+.delete-button {
+    border-color: #d63638 !important;
+    color: #d63638 !important;
+}
+
+.delete-button:hover {
+    background-color: #d63638 !important;
+    color: #fff !important;
+    border-color: #d63638 !important;
+}
+
+/* Select2 Override to match WP Admin height */
+.ewpt-wrapper .select2-container .select2-selection--single {
+    height: 30px;
+    border-color: #8c8f94;
+}
+.ewpt-wrapper .select2-container--default .select2-selection--single .select2-selection__rendered {
+    line-height: 28px;
+}
